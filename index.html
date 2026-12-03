@@ -121,7 +121,7 @@
             <button id="btnEsToEn">Hablar Español (Translate to English)</button>
         </div>
         <div id="status">Initializing...</div>
-        <div id="credit">Created by Chris Laurin - Powered by Ariens</div>
+        <div id="credit">Created by Chris Laurin & Axton Crowell - Powered by Ariens</div>
         <div id="captions"></div>
         <!-- JavaScript functionality goes here -->
         <script>
@@ -132,7 +132,7 @@
             const MAX_LINES = 5;
 
             let currentSourceLang = 'en-US';
-            let currentTargetLang = 'es';
+            let currentTargetLang = 'es-MX';
             let recognition = null;
 
             if (!('SpeechRecognition' in window || 'webkitSpeechRecognition' in window)) {
@@ -233,7 +233,7 @@
                 }
 
                 btnEnToEs.addEventListener('click', () => {
-                    switchLanguage('en-US', 'es');
+                    switchLanguage('en-US', 'es-MX');
                     btnEnToEs.classList.add('active');
                     btnEsToEn.classList.remove('active');
                 }
