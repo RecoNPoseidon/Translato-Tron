@@ -1,0 +1,11 @@
+ </style>
+    </head>
+    <body>
+        <div id="logo"></div>
+        <div id="controls">
+            <button id="btnEnToEs" class="active">Speak English (Translate to Spanish)</button>
+            <button id="btnEsToEn">Hablar Español (Translate to English)</button>
+        </div>
+        <div id="status">Initializing...</div>
+        <div id="credit">Created by Chris Laurin - Powered by Ariens</div>
+        <div id="captions"></div>
